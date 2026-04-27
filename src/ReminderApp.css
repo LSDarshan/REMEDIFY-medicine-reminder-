@@ -1,0 +1,542 @@
+.Card {
+  width: min(1000px, 95%);
+  border-radius: 32px;
+  background: rgba(20, 20, 20, 0.4);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  color: #ffffff;
+  position: relative;
+  z-index: 10;
+  margin: 40px auto;
+}
+
+@media (max-width: 600px) {
+  .Card {
+    padding: 24px;
+  }
+}
+
+.LandingPage {
+  width: 100vw;
+  min-height: 100vh;
+  color: #ffffff;
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.LandingSection {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+  position: relative;
+}
+
+.LandingSection.HeroSection {
+  min-height: 90vh;
+  justify-content: center;
+}
+
+.LandingSection.FeatureSection {
+  justify-content: center;
+  align-items: center;
+}
+
+.SplitSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 60px;
+  margin: 40px 0;
+}
+
+.SplitSection.Reverse {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 900px) {
+  .SplitSection {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 40px;
+  }
+  .SplitSection.Reverse {
+    flex-direction: column-reverse;
+  }
+}
+
+.TextSide {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .TextSide {
+    align-items: center;
+  }
+}
+
+.GraphicSide {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.FeatureGraphic {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.4));
+  border-radius: 32px;
+}
+
+.FeatureCard {
+  background: rgba(20, 20, 20, 0.4);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 32px;
+  padding: 60px 40px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
+  margin: 40px 0;
+}
+
+.FeatureTitle {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.GradientText {
+  background: linear-gradient(135deg, #4fffe1, #bafcff, #a8c8ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.FeatureText {
+  font-size: clamp(18px, 2.5vw, 24px);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+}
+
+.HeroTop {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.BrandPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.BrandDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #ffd163;
+  box-shadow: 0 0 0 4px rgba(255, 209, 99, 0.18);
+}
+
+.BrandText {
+  font-weight: 900;
+  letter-spacing: 0.6px;
+}
+
+.BrandTag {
+  font-size: 12px;
+  opacity: 0.75;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  padding-left: 10px;
+}
+
+.Hero {
+  position: relative;
+  z-index: 1;
+  padding: 18px 6px 8px;
+}
+
+.HeroTitle {
+  font-size: clamp(48px, 10vw, 96px);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  font-weight: 900;
+  margin-top: 24px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.Accent {
+  color: #ffd163;
+}
+
+.HeroSub {
+  margin-top: 24px;
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 600;
+  max-width: 600px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.HeroCtas {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+.BtnBig {
+  padding: 12px 14px;
+  border-radius: 999px;
+}
+
+.BtnGhost {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.HeroStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 60px;
+  width: 100%;
+  max-width: 800px;
+}
+
+@media (max-width: 720px) {
+  .HeroStats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.Stat {
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(20, 20, 20, 0.4);
+  backdrop-filter: blur(20px);
+  padding: 24px;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.StatNum {
+  font-weight: 950;
+  font-size: 18px;
+}
+
+.StatLabel {
+  opacity: 0.78;
+  margin-top: 4px;
+  font-size: 12px;
+  text-transform: lowercase;
+}
+
+.HeroFoot {
+  margin-top: 14px;
+  opacity: 0.72;
+  font-size: 12px;
+}
+
+.TitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.Title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.Sub {
+  opacity: 0.78;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.Grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 16px;
+}
+
+@media (max-width: 860px) {
+  .Grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.Panel {
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.2);
+  padding: 24px;
+}
+
+.PanelTitle {
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.Row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.Row3 {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 10px;
+}
+
+.Field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.Label {
+  font-size: 13px;
+  opacity: 0.6;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.Input {
+  border-radius: 16px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.Input:focus {
+  border-color: #4fffe1;
+  box-shadow: 0 0 0 4px rgba(79, 255, 225, 0.15);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.BtnRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.Btn {
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 12px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.Btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.BtnPrimary {
+  background: linear-gradient(135deg, #4fffe1, #a8c8ff);
+  color: #000000;
+  border: none;
+}
+
+.BtnPrimary:hover {
+  background: linear-gradient(135deg, #7affea, #c8ddff);
+  box-shadow: 0 0 20px rgba(79, 255, 225, 0.3);
+}
+
+.BtnDanger {
+  background: rgba(255, 59, 48, 0.1);
+  color: #ff453a;
+  border: 1px solid rgba(255, 59, 48, 0.2);
+}
+
+.BtnDanger:hover {
+  background: rgba(255, 59, 48, 0.2);
+}
+
+.BtnSmall {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.Times {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.Chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.ChipTime {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+.List {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.ItemTitle {
+  font-weight: 800;
+}
+
+.ItemMeta {
+  opacity: 0.8;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.Badge {
+  font-size: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.AlarmOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.AlarmModal {
+  background: rgba(20, 20, 20, 0.8);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 32px;
+  padding: 40px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8), 0 0 40px rgba(79, 255, 225, 0.2);
+  color: #fff;
+}
+
+.AlarmIcon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  animation: shake 1s infinite cubic-bezier(.36,.07,.19,.97);
+}
+
+@keyframes shake {
+  10%, 90% { transform: translate3d(-2px, 0, 0) rotate(-5deg); }
+  20%, 80% { transform: translate3d(4px, 0, 0) rotate(5deg); }
+  30%, 50%, 70% { transform: translate3d(-8px, 0, 0) rotate(-10deg); }
+  40%, 60% { transform: translate3d(8px, 0, 0) rotate(10deg); }
+}
+
+.AlarmTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #4fffe1;
+}
+
+.AlarmMedName {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+.AlarmMedDose {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-bottom: 16px;
+}
+
+.AlarmTime {
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.TutorialIcon {
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+.TutorialText {
+  font-size: 20px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-top: 16px;
+}
+
