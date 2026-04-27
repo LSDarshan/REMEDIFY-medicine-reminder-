@@ -1,7 +1,7 @@
 ### REMEDIFY 
 # Remedify is a modern web application designed to help you manage your daily medication schedule. Users can easily add their medicines, set custom intake times, and receive persistent, alarm-style push notifications to ensure they never miss a dose.
 
-![Remedify Interface](public/sync_graphic.png)
+
 
 ## ✨ Features
 
